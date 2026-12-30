@@ -16,6 +16,7 @@ details, no measurements and no information about how the program is used.
 - **Measurements, saved 3D views and settings** are stored on your computer, with the library or in your Windows
   user settings.
 - **Pictures and folders you only open** are read from where they are and are not copied.
+- **A ZIP file you only open** is unpacked into a working folder on your computer so that it can be shown. HarmenDCM removes that folder when the study is closed, and clears anything left there the next time it starts.
 
 Images and patient details are not encrypted by HarmenDCM. Protect them the way you protect other patient data on
 that computer, for example with disk encryption and a locked account.
