@@ -1,6 +1,6 @@
 # HarmenDCM privacy policy
 
-Last updated: 28 December 2026
+Last updated: 2 January 2027
 
 HarmenDCM is a viewer for medical images (DICOM). It runs on your own computer.
 
@@ -23,13 +23,18 @@ that computer, for example with disk encryption and a locked account.
 
 ## Connections HarmenDCM makes
 
-HarmenDCM connects to the internet only when you ask it to:
+HarmenDCM makes these connections, and no others:
 
 - **The PACS tab** shows the website whose address you enter in File > Settings, using the Microsoft Edge WebView2
   component of Windows. You sign in on that website yourself. HarmenDCM does not read, store or send your username
   or password; WebView2 may keep you signed in on your computer, as a browser does. What that website collects is
   governed by its own policy and by Microsoft's privacy statement for WebView2.
 - **Downloads from that website** are saved on your computer and, if you choose, added to the library.
+- **Update notice (Microsoft Store version only).** When HarmenDCM starts, and a few times a day while it stays
+  open, it asks the Microsoft Store, through Windows, whether a newer version is available, and says so in a line at
+  the top of its window. HarmenDCM sends nothing about you or your studies with that question; what Windows and the
+  Store exchange is governed by Microsoft's privacy statement. You can switch this off under Help > "Tell me when an
+  update is available".
 
 HarmenDCM sends no images or patient data to any website. It does not upload anything to a PACS.
 
